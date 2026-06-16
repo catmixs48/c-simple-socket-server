@@ -1,0 +1,9 @@
+open Socket.exe.
+|
+open cmd.
+|
+paste This curl -v telnet://localhost:8080
+
+press Enter
+
+Watch Socket.exe ConsoleWindow
